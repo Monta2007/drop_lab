@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Drop Lab Mark Light">
+  <!-- Lab viewfinder corner brackets -->
+  <g fill="none" stroke="#0E1014" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter" opacity="0.9">
+    <path d="M 28 46 L 28 28 L 46 28" />
+    <path d="M 194 28 L 212 28 L 212 46" />
+    <path d="M 28 194 L 28 212 L 46 212" />
+    <path d="M 194 212 L 212 212 L 212 194" />
+  </g>
+
+  <!-- Architectural D with integrated downward drop arrow -->
+  <path fill="#0E1014" d="
+    M 56 48
+    L 120 48
+    A 44 44 0 0 1 164 92
+    L 164 118
+    L 126 156
+    L 108 138
+    L 119 127
+    L 126 134
+    L 148 112
+    L 148 92
+    A 28 28 0 0 0 120 64
+    L 72 64
+    L 72 128
+    L 78 128
+    L 78 144
+    L 56 144
+    Z
+  " />
+
+  <!-- Interlocking L -->
+  <path fill="#0E1014" d="
+    M 86 78
+    L 102 78
+    L 102 172
+    L 156 172
+    L 156 188
+    L 86 188
+    Z
+  " />
+
+  <!-- Mint precision accent pixel -->
+  <rect x="170" y="172" width="16" height="16" fill="#00D48A" />
+</svg>
